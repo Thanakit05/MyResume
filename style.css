@@ -1,0 +1,124 @@
+.profile-picture img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 5px solid #00bcd4;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease-in-out;
+}
+
+
+.profile-picture img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #00bcd4;
+}
+
+
+
+.page-section {
+    
+    padding: 6rem 0; 
+}
+
+.page-section {
+    padding-top: 7rem; 
+    padding-bottom: 7rem;
+}
+
+
+.bg-primary {
+    background-color: #e0f7fa !important;
+    color: #004d40 !important;
+}
+
+.bg-secondary {
+    background-color: #004d40 !important;
+    color: #e0f7fa !important;
+}
+
+.bg-dark {
+    background-color: #263238 !important;
+}
+
+header.masthead {
+    background-color: #ffffff !important;
+}
+
+
+
+.divider {
+    max-width: 25rem;
+    padding-top: 0.5rem;
+    border: 0;
+    border-top: 5px solid;
+    margin-left: auto;
+    margin-right: auto;
+    opacity: 1;
+}
+
+
+.divider.light {
+    border-color: #ff9800;
+}
+
+
+.divider.dark {
+    border-color: #cddc39;
+}
+
+
+
+
+.page-section-heading {
+    color: #00bcd4 !important;
+}
+
+#skills h2,
+#skills h3 {
+    color: #cddc39 !important;
+}
+
+#projects h2, #projects h3 {
+    color: #00bcd4 !important; 
+}
+#projects .card-text {
+    color: #263238; 
+}
+
+.fa-check-circle,
+.fa-microchip,
+.fa-network-wired,
+.fa-handshake,
+.fa-users {
+    color: #ff9800;
+}
+
+
+
+.card {
+    transition: all 0.3s ease-in-out;
+    border: 1px solid #dee2e6;
+    color: #263238;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 77, 64, 0.3) !important;
+    border-color: #00bcd4;
+}
+
+
+.list-group-item {
+    transition: background-color 0.3s;
+}
+
+.list-group-item:hover {
+    background-color: #b2ebf2;
+}
+
+
+a.text-decoration-none,
+.list-group-item a {
+    color: #00bcd4 !important;
+    font-weight: bold;
+}
